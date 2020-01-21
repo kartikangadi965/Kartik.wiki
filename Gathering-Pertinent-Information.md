@@ -14,4 +14,13 @@ To keep the robot balanced, the motors must counteract the robot falling. This a
 ### Aurdino Self Balancing Robot
 * The self-balancing robot is similar to an upside down pendulum. Unlike a normal pendulum which keeps on swinging once given a nudge, this inverted pendulum cannot stay balanced on its own. It will simply fall over. Then how do we balance it? Consider balancing a broomstick on our index finger which is a classic example of balancing an inverted pendulum. We move our finger in the direction in which the stick is falling. Similar is the case with a self-balancing robot, only that the robot will fall either forward or backward. Just like how we balance a stick on our finger, we balance the robot by driving its wheels in the direction in which it is falling. What we are trying to do here is to keep the center of gravity of the robot exactly above the pivot point.
 ![1 image](https://cdn.instructables.com/FP1/I58F/J20PI3IE/FP1I58FJ20PI3IE.LARGE.jpg?auto=webp&frame=1&crop=3:2&width=414&fit=bounds)
-[1solution](https://www.instructables.com/id/Arduino-Self-Balancing-Robot-1/)
+
+[view page](https://www.instructables.com/id/Arduino-Self-Balancing-Robot-1/)
+
+### Balancing Robot With Ultrasonic Sensor
+Normally balancing bots use motors and gyros,but my minimal bot uses just servos and an untrasonic distance sensor.   Used an old boe-bot platform: 2x continuous rotation servos Aluminium base The boe-bot came with a a basic stamp MCU, so I replaced that with an Arduino Uno Boe-bot's are normally rover type bots, but I moved the servo/wheel mountings to the edge and stood it up on its end to make a balancing robot.
+
+
+![ultrasonic sensor bot](https://www.robotshop.com/community/uploads/robots/m/i/mikerr/imported/c3c322172fb74c58b003f51996b3ac96/full.jpg?v=20180913173633)
+
+[view page](https://www.robotshop.com/community/robots/show/balancing-bot-with-ultrasonic-sensor-no-gyros)
