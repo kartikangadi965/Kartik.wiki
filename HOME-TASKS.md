@@ -10,3 +10,5 @@
 
 ![CODE STATE FLOW](![Screenshot (28)](https://user-images.githubusercontent.com/60025778/79596166-b16ccc00-80fd-11ea-94db-4ee30b44fc09.png))
 
+![COD EIN THE CHART ](![Screenshot (30)](https://user-images.githubusercontent.com/60025778/79597527-0b6e9100-8100-11ea-86df-c264d787fbaf.png))
+
