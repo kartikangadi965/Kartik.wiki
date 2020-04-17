@@ -8,3 +8,5 @@
 
 # STATE FLOW FOR SPRINT 01
 
+![CODE STATE FLOW](![Screenshot (28)](https://user-images.githubusercontent.com/60025778/79596166-b16ccc00-80fd-11ea-94db-4ee30b44fc09.png))
+
